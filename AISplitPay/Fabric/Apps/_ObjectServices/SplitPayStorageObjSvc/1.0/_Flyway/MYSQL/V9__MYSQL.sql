@@ -1,0 +1,16 @@
+CREATE TABLE `Users`(
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`email` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`name` VARCHAR(40),
+	`password` VARCHAR(40),
+	`phone` VARCHAR(40),
+	`provider` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	`username` VARCHAR(40) NOT NULL,
+	PRIMARY KEY(`username`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `Users`
+	ADD CONSTRAINT `9983e5078ac85f1f0e5717b407ee00` UNIQUE KEY(`username`);

@@ -1,0 +1,52 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "45dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s4815fe975a34bdbb815620edb3a53fd",
+    "_text_": "Done",
+    "_top_": {
+        "type": "string",
+        "value": "10%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "80%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s1d66523153744e1951eaf2ea8b0fdb4"
+    },
+    "displaytext": true,
+    "id": "btnEditSplit",
+    "ide_onClick": "AS_Button_b9f33f2a5c9c447295834426c9f43f97",
+    "info": null,
+    "isvisible": true,
+    "kuid": "d73bb58fc05a4333a4fb7af8580f81f7",
+    "masterType": 1,
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "frmSuccess",
+    "wType": "Button",
+    "zindex": 1
+}

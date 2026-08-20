@@ -1,0 +1,57 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "10dp"
+    },
+    "_skin_": "sb38c797e40246c4a1751dba409481ab",
+    "_text_": "Get Started",
+    "_width_": {
+        "type": "string",
+        "value": "70%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "30%"
+    },
+    "containerId": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s1d66523153744e1951eaf2ea8b0fdb4"
+    },
+    "displaytext": true,
+    "id": "ButtonRound",
+    "ide_onClick": "AS_Button_a3e41ccf1cb44b45935ee8a52885da89",
+    "info": null,
+    "isvisible": true,
+    "kuid": "b30d6428cf6c4ddb9e422dbc3118e110",
+    "masterType": 1,
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "segWelcomeTemplate",
+    "wType": "Button",
+    "zindex": 1
+}

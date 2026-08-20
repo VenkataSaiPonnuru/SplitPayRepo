@@ -1,0 +1,55 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "number",
+        "value": "0"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sb38c797e40246c4a1751dba409481ab",
+    "_text_": "Accept & Create Account",
+    "_top_": {
+        "type": "string",
+        "value": "8.00%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "89%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "49.60%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s8fe0b695f724736b0453f7d8ad0179f"
+    },
+    "displaytext": true,
+    "id": "btnAcceptAndCreate",
+    "ide_onClick": "AS_Button_ef5c05c19b0f4c438c9d7919a31f1449",
+    "info": null,
+    "isvisible": true,
+    "kuid": "jeef505ab7764958af93aa86f700b6a4",
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "frmAcceptInvitation",
+    "wType": "Button",
+    "zindex": 3
+}

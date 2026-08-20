@@ -1,0 +1,54 @@
+{
+    "services": [
+        {
+            "serviceId": "da65dc53-d312-497e-8644-05d85fd8c23c",
+            "serviceName": "SplitPayStorageObjSvc",
+            "serviceETag": "031baad3-43f9-461b-b2d0-f7cd8e926e6d",
+            "objects": [
+                {
+                    "objectId": "444708",
+                    "objectName": "Members",
+                    "objectETag": "8286b20c-55fb-439d-9bac-541ce0f9beb6"
+                },
+                {
+                    "objectId": "444710",
+                    "objectName": "Cards",
+                    "objectETag": "240cbeb0-3402-4464-9260-00d5a6abafb7"
+                },
+                {
+                    "objectId": "444712",
+                    "objectName": "SplitRules",
+                    "objectETag": "29f647f7-62a7-4f55-8c6d-b6b9e5ea7ac6"
+                },
+                {
+                    "objectId": "444714",
+                    "objectName": "SpaceMembers",
+                    "objectETag": "b8150c21-f6c2-4fab-8112-31986ffe59de"
+                },
+                {
+                    "objectId": "444716",
+                    "objectName": "BankAccounts",
+                    "objectETag": "6234087a-8b2a-4799-90de-0c73689122be"
+                },
+                {
+                    "objectId": "444718",
+                    "objectName": "Transactions",
+                    "objectETag": "d0e1f171-5233-4bcd-bb83-a3b340e8ac36"
+                },
+                {
+                    "objectId": "444720",
+                    "objectName": "TransactionSplits",
+                    "objectETag": "add27236-47ca-42c6-9267-c4933c5194a1"
+                },
+                {
+                    "objectId": "444722",
+                    "objectName": "Spaces",
+                    "objectETag": "d800b5b3-94f9-4cdd-a835-a14c6fb6eef1"
+                }
+            ]
+        }
+    ],
+    "appInfo": {
+        "serviceDocEtag": "0000019962C28FB0"
+    }
+}

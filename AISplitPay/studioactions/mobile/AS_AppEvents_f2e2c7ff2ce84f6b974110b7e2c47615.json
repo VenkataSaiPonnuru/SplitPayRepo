@@ -1,0 +1,26 @@
+{
+    "AS_AppEvents_f2e2c7ff2ce84f6b974110b7e2c47615": {
+        "id": "AS_AppEvents_f2e2c7ff2ce84f6b974110b7e2c47615",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "eventType": "App Service",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__bdf7e30faede4e6fa8eb3238d8aeb61d",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "appserviceHandler",
+            "display": "appserviceHandler",
+            "inputparams": [{
+                "name": "params",
+                "value": " eventobject"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "module"
+        }]
+    }
+}

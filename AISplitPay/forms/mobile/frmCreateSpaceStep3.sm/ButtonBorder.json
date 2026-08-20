@@ -1,0 +1,49 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "10dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "10dp"
+    },
+    "_skin_": "s4815fe975a34bdbb815620edb3a53fd",
+    "_text_": "+ Add Custome Rule",
+    "_top_": {
+        "type": "string",
+        "value": "3%"
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "s9a4d9d7cdbf4120b2a679d4095fdb36",
+    "id": "ButtonBorder",
+    "info": null,
+    "isvisible": true,
+    "kuid": "c7e57ed9a3fe434998086a4affdb89ee",
+    "masterType": 1,
+    "name": "kony.ui.Button",
+    "parent": "BorderButtonRound",
+    "pf": "frmCreateSpaceStep3",
+    "wType": "Button",
+    "zindex": 1
+}

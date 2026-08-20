@@ -1,0 +1,51 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "10dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_skin_": "s13e3304719e4511bb4559aa0f6431db",
+    "_text_": "Add to Wallet",
+    "_top_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "sfc58cf923224a3b86b3bd600de6a171"
+    },
+    "displaytext": true,
+    "id": "ButtonBorderTripleLeft",
+    "ide_onClick": "AS_Button_gd632871743b43018b23fd51d4aabe8b",
+    "info": null,
+    "isvisible": true,
+    "kuid": "a9b8bdfe67144f5e8a40d676c289b48f",
+    "name": "kony.ui.Button",
+    "parent": "ContainerButtonBorderTripleLeft",
+    "pf": "frmSpaceDetails",
+    "wType": "Button",
+    "zindex": 1
+}

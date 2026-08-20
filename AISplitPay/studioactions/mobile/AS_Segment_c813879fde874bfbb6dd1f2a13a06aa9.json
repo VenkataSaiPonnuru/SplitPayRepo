@@ -1,0 +1,37 @@
+{
+    "AS_Segment_c813879fde874bfbb6dd1f2a13a06aa9": {
+        "id": "AS_Segment_c813879fde874bfbb6dd1f2a13a06aa9",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "number",
+            "name": "sectionNumber"
+        }, {
+            "datatype": "number",
+            "name": "rowNumber"
+        }],
+        "contextObj": {
+            "name": "frmSpaceManagement",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ade1b573025a4c158ba5a318fcd21995"
+        },
+        "language": "js",
+        "eventType": "onRowClick",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ae7174febb8747ec9c25a19445462d98",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "onClickSegRow",
+            "display": "onClickSegRow",
+            "inputparams": [{
+                "name": "eventObj"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

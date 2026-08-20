@@ -1,0 +1,2 @@
+ALTER TABLE `Spaces`
+	MODIFY `rule` VARCHAR(2000);

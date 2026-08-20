@@ -1,0 +1,68 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s2a49c2a9b9c412f940b35acea06a49b",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "children": [
+        "headerContainer25",
+        "flxCard",
+        "flxCardOperations",
+        "lblSeparator",
+        "lblAvailableCredit",
+        "Slider0a48a7794d7b24c",
+        "FlexGroup0cbfa4cdce0864c",
+        "CopylblAvailableCreditt0b9738d20192a4a",
+        "segTransactions"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxMain",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "h5c79ad703f24ddfa87534b5a2933a58",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "frmSpaceDetails",
+    "pf": "frmSpaceDetails",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

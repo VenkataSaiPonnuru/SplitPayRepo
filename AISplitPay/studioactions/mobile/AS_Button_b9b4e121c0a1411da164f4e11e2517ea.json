@@ -1,0 +1,35 @@
+{
+    "AS_Button_b9b4e121c0a1411da164f4e11e2517ea": {
+        "id": "AS_Button_b9b4e121c0a1411da164f4e11e2517ea",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmCreateSpaceStep1",
+            "type": "forms",
+            "platform": "",
+            "KUID": "h0599d18abd74275b76d8b96fb65b776"
+        },
+        "language": "js",
+        "eventType": "onClick",
+        "actions": [{
+            "id": "ADD_SNIPPET_b037453f46ca4b0aaa4b65ac9cf447c8",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "gblSpaceObject = {\n  \"spaceId\" : \"85703\",\n  \"spaceName\" : this.view.tbxSpaceName.text,\n  \"spaceIcon\" : gblSpaceIcon,\n  \"spaceCreatedBy\" : gblLoggedInEmail,\n  \"rule\" : \"\",\n  \"memebersList\" : gblLoggedInEmail\n};",
+            "parentId": null
+        }, {
+            "id": "NAVIGATE_TO_FORM__cf878f4b0a804326895e083077a2eeb7",
+            "type": "NAVIGATE_TO_FORM",
+            "formId": "frmCreateSpaceStep2",
+            "formKUID": "a624739189b14740b288c66e528b20d8",
+            "projectName": "AISplitPay",
+            "mappings": {},
+            "mappingsOrder": [],
+            "enableMappingEditor": true,
+            "package": "",
+            "isCustomInput": false
+        }]
+    }
+}

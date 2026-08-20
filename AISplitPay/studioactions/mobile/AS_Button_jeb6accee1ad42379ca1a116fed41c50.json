@@ -1,0 +1,19 @@
+{
+    "AS_Button_jeb6accee1ad42379ca1a116fed41c50": {
+        "id": "AS_Button_jeb6accee1ad42379ca1a116fed41c50",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmLogin",
+            "type": "forms",
+            "platform": "",
+            "KUID": "g66bb75bb7ad44e8bd4e91161c239d68"
+        },
+        "language": "js",
+        "eventType": "onClick",
+        "actions": []
+    }
+}

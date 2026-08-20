@@ -1,0 +1,324 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "avatar.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Ajith",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-956-7873",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "avatar_design.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Bhanoji",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-469-9309",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "konymp_user_image_1.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Mallesh",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 586-917-3612",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "woman.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Padma",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-629-7182",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "woman__2_.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Pranavi B",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ".+1 - 586-629-6428",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "avatar.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Ravi Chandra P",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-629-3461",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "woman__1_.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Srivani",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-963-7873",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "konymp_user_image_1.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "VenkataSai Ponnuru",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-426-7873",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "woman__2_.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Teja",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-814-3245",
+                "type": "Label"
+            }
+        },
+        {
+            "imgArrow": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "checkbox_inactive_1.png",
+                "type": "Image"
+            },
+            "imgUser": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "woman.png",
+                "type": "Image"
+            },
+            "lblHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Navya",
+                "type": "Label"
+            },
+            "lblSubHeader": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "+1 - 469-972-3249",
+                "type": "Label"
+            }
+        }
+    ],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "09",
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": false,
+    "id": "segContacts",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "e2496de518d24236a32d47406663a847",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom"
+    },
+    "parent": "flxContacts",
+    "pf": "frmCreateSpaceStep2",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "fbef4f1c819d4f9f9b00557f23732d5a",
+    "rowcounter": 9,
+    "rowfocusskin": "sdc8053a97e9473e869bb67af032adcb",
+    "rowskin": "sf523235d96243078c58ec059d230feb",
+    "rowtemplate": "flxContactsTemplate",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionheaderskin": "saf04641b4bd486386831baaa072f966",
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": null,
+    "selectionbehavior": "default",
+    "separatorcolor": "24252700",
+    "separatorrequired": true,
+    "separatorthickness": 1,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "flxContactsTemplate": "flxContactsTemplate",
+        "flxImage": "flxImage",
+        "imgArrow": "imgArrow",
+        "imgUser": "imgUser",
+        "lblHeader": "lblHeader",
+        "lblSubHeader": "lblSubHeader"
+    },
+    "zindex": 1
+}

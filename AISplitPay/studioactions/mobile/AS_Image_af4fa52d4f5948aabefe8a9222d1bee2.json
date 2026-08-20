@@ -1,0 +1,38 @@
+{
+    "AS_Image_af4fa52d4f5948aabefe8a9222d1bee2": {
+        "id": "AS_Image_af4fa52d4f5948aabefe8a9222d1bee2",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmCreateSpaceStep1",
+            "type": "forms",
+            "platform": "",
+            "KUID": "h0599d18abd74275b76d8b96fb65b776"
+        },
+        "language": "js",
+        "eventType": "onTouchEnd",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__fa5a968ccfd4437ba34f642093afd067",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "selectSpaceIcon",
+            "display": "selectSpaceIcon",
+            "inputparams": [{
+                "name": "num",
+                "value": "1"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

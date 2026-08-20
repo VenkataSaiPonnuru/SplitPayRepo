@@ -1,0 +1,52 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "80dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sf99835c61284a2da83d67c39cb99b7a",
+    "_text_": "",
+    "_width_": {
+        "type": "string",
+        "value": "80dp"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s694ba85b8c64976aa29e7ce317fe9c9"
+    },
+    "displaytext": true,
+    "id": "CopyButtonRoundFloat0cd19ba4036ea4b",
+    "ide_onClick": "AS_Button_b0628eac562c447b97bca1d8a858ceb9",
+    "info": null,
+    "isvisible": true,
+    "kuid": "f7921720aa804b95979de9f340b50c4a",
+    "masterType": 1,
+    "name": "kony.ui.Button",
+    "parent": "flxChatBot",
+    "pf": "frmDashboard",
+    "wType": "Button",
+    "zindex": 1
+}

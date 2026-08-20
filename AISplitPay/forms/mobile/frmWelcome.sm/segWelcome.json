@@ -1,0 +1,178 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        {
+            "ButtonRound": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Skip",
+                "type": "Button"
+            },
+            "imgIcon": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "welcome_icon1.png",
+                "type": "Image"
+            },
+            "lblText": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Split Expenses Made Easy",
+                "type": "Label"
+            }
+        },
+        {
+            "ButtonRound": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Skip",
+                "type": "Button"
+            },
+            "imgIcon": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "welcome_icon2.png",
+                "type": "Image"
+            },
+            "lblText": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Create Space & Set Rules",
+                "type": "Label"
+            }
+        },
+        {
+            "ButtonRound": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Skip",
+                "type": "Button"
+            },
+            "imgIcon": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "welcome_icon3.png",
+                "type": "Image"
+            },
+            "lblText": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Provision Virtual Cards",
+                "type": "Label"
+            }
+        },
+        {
+            "ButtonRound": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Get Started",
+                "type": "Button"
+            },
+            "imgIcon": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "welcome_icon4.png",
+                "type": "Image"
+            },
+            "lblText": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Automate Transactions",
+                "type": "Label"
+            }
+        }
+    ],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "03",
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": false,
+    "id": "segWelcome",
+    "info": null,
+    "invokedProperty": "pageOffDotImage",
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "c7707bfc77da417aa2f69b2a37672f18",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom",
+        "vdistance": 1
+    },
+    "parent": "frmWelcome",
+    "pf": "frmWelcome",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "a7d35092139b48e4a060be7f39b48406",
+    "rowcounter": 3,
+    "rowfocusskin": "sdc8053a97e9473e869bb67af032adcb",
+    "rowskin": "s42f8008f5b7457bbadc99944d3d08d2",
+    "rowtemplate": "flxMain",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionheaderskin": "saf04641b4bd486386831baaa072f966",
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "selectionbehaviorconfig": null,
+    "separatorcolor": "aaaaaa00",
+    "separatorrequired": true,
+    "separatorthickness": 1,
+    "showscrollbars": false,
+    "swipeContext": {
+        "currentPage": 0,
+        "imageWidth": 1080,
+        "widthRatio": 0
+    },
+    "viewtype": "pageview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "ButtonRound": "ButtonRound",
+        "flxMain": "flxMain",
+        "imgIcon": "imgIcon",
+        "lblText": "lblText"
+    },
+    "zindex": 1
+}

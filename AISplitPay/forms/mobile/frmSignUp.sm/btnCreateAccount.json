@@ -1,0 +1,52 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "number",
+        "value": "0"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sb38c797e40246c4a1751dba409481ab",
+    "_text_": "Create Account",
+    "_top_": {
+        "type": "string",
+        "value": "5%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "89%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50.00%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "s8fe0b695f724736b0453f7d8ad0179f",
+    "id": "btnCreateAccount",
+    "info": null,
+    "isvisible": true,
+    "kuid": "e623e99b857d475791de40d324ff8901",
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "frmSignUp",
+    "wType": "Button",
+    "zindex": 3
+}

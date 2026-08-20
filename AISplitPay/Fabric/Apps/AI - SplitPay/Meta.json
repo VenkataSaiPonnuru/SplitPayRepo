@@ -1,0 +1,35 @@
+{
+  "meta" : "{\"1904e888-5661-481b-b7d6-c57662ec9feb\":{\"isUpdated\":true}}",
+  "subType" : "customapp",
+  "description" : "AI - SplitPay",
+  "version" : "1.0",
+  "intSvcs" : [ {
+    "name" : "CAASWebhook",
+    "version" : "1.0",
+    "etag" : "4d07c499-9955-4f85-ba92-e141cf0fd4c0"
+  }, {
+    "name" : "MockDataBankingSplitPay",
+    "version" : "1.0",
+    "etag" : "2457e482-57ff-4e75-9a27-f1cf4441e3c5"
+  }, {
+    "name" : "PlaidACH",
+    "version" : "1.0",
+    "etag" : "c776f910-cbf1-44e4-ab0b-7ce23ed042c4"
+  }, {
+    "name" : "voltmxmpBotFrameworkSplitPay",
+    "version" : "1.0",
+    "etag" : "6132b2ac-8998-4be3-97a7-a10a3da804ec"
+  } ],
+  "objectSvcs" : [ {
+    "name" : "SplitPayStorageObjSvc",
+    "version" : "1.0",
+    "etag" : "031baad3-43f9-461b-b2d0-f7cd8e926e6d"
+  } ],
+  "workflowSvcs" : [ {
+    "name" : "AISplitPay_RealTime_Settlement",
+    "version" : "1.0",
+    "etag" : "e4de9c2d-8764-4627-9b2f-8018918a6622"
+  } ],
+  "identity" : [ "SplitPayGoogleIdentity" ],
+  "identitySvcConf" : "{\"session_idle_timeout_mins\":20,\"session_max_duration_mins\":360,\"show_security_attributes\":false,\"is_integrity_enabled\":false,\"auto_extend\":true}"
+}

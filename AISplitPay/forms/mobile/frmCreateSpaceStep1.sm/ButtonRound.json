@@ -1,0 +1,56 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "15dp"
+    },
+    "_height_": {
+        "type": "string",
+        "value": "45dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sb38c797e40246c4a1751dba409481ab",
+    "_text_": "Continue",
+    "_top_": {
+        "type": "string",
+        "value": "10%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "80%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s1d66523153744e1951eaf2ea8b0fdb4"
+    },
+    "displaytext": true,
+    "id": "ButtonRound",
+    "ide_onClick": "AS_Button_b9b4e121c0a1411da164f4e11e2517ea",
+    "info": null,
+    "isvisible": true,
+    "kuid": "dbe750bd43b849e2853d550799397f5c",
+    "masterType": 1,
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "frmCreateSpaceStep1",
+    "wType": "Button",
+    "zindex": 1
+}

@@ -1,0 +1,53 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "number",
+        "value": "0"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sb38c797e40246c4a1751dba409481ab",
+    "_text_": "Securely Link Account",
+    "_top_": {
+        "type": "string",
+        "value": "8.00%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "89%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "s8fe0b695f724736b0453f7d8ad0179f",
+    "id": "btnLinkWithPlaid",
+    "ide_onClick": "AS_Button_f18ab3b7a7af4f529331a62cb5caae3d",
+    "info": null,
+    "isvisible": true,
+    "kuid": "idbf6b0d5b8f4e608ad2b8c452517d1b",
+    "name": "kony.ui.Button",
+    "parent": "flxMain",
+    "pf": "frmLinkAccount",
+    "wType": "Button",
+    "zindex": 3
+}

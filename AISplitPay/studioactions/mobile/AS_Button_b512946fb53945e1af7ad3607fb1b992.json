@@ -1,0 +1,29 @@
+{
+    "AS_Button_b512946fb53945e1af7ad3607fb1b992": {
+        "id": "AS_Button_b512946fb53945e1af7ad3607fb1b992",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmSpaceManagement",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ade1b573025a4c158ba5a318fcd21995"
+        },
+        "language": "js",
+        "eventType": "onClick",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__g774b7a415c84b1382af22e179fc02c3",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "inviteMemebers",
+            "display": "inviteMemebers",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

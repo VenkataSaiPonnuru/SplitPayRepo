@@ -1,0 +1,3 @@
+ALTER TABLE `Users`
+	DROP PRIMARY KEY,
+	ADD PRIMARY KEY(`username`);

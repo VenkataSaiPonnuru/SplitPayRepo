@@ -1,0 +1,54 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_height_": {
+        "type": "string",
+        "value": "30dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_skin_": "sdc789fc40ad43a5b9619cc778349d46",
+    "_text_": "Edit",
+    "_width_": {
+        "type": "string",
+        "value": "65dp"
+    },
+    "canUpdateUI": true,
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "sfc58cf923224a3b86b3bd600de6a171"
+    },
+    "displaytext": true,
+    "id": "btnEdit",
+    "info": null,
+    "isvisible": true,
+    "kuid": "fa33eb6226d54cdd98e6e28b78a3586d",
+    "name": "kony.ui.Button",
+    "parent": "flxRules",
+    "pf": "frmSpaceManagement",
+    "wType": "Button",
+    "zindex": 1
+}

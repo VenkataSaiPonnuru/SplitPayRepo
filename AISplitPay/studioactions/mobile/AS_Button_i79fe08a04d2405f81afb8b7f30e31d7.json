@@ -1,0 +1,33 @@
+{
+    "AS_Button_i79fe08a04d2405f81afb8b7f30e31d7": {
+        "id": "AS_Button_i79fe08a04d2405f81afb8b7f30e31d7",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmCreateSpaceStep3",
+            "type": "forms",
+            "platform": "",
+            "KUID": "b830eee5478244439e3cd21bbef0dbef"
+        },
+        "language": "js",
+        "eventType": "onClick",
+        "actions": [{
+            "id": "ADD_SNIPPET_af7552bc61b34febb4e63fad77b70ed7",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "gblSpaceObject.rule = \"Split Equally\";",
+            "parentId": null
+        }, {
+            "id": "INVOKE_FUNCTION__f6c78af7ea4c4a43950e486ab8f916e5",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "createSpace",
+            "display": "createSpace",
+            "inputparams": [],
+            "parentId": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

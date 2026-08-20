@@ -1,0 +1,15 @@
+CREATE TABLE `Members`(
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`email` VARCHAR(40) NOT NULL,
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`name` VARCHAR(40),
+	`password` VARCHAR(40),
+	`phone` VARCHAR(40),
+	`provider` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	PRIMARY KEY(`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `Members`
+	ADD CONSTRAINT `e19daefeadbb5dd4ed0cad5b6f10ce` UNIQUE KEY(`email`);

@@ -1,0 +1,29 @@
+{
+    "AS_TextField_aae0d3be8a8c48f3bd99bb6d10b6e446": {
+        "id": "AS_TextField_aae0d3be8a8c48f3bd99bb6d10b6e446",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "changedtext"
+        }],
+        "contextObj": {
+            "name": "frmSignUp",
+            "type": "forms",
+            "platform": null,
+            "KUID": "de3683fe0df34b3bae930d845f6e19ce"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onDone_d11577e2b66b447c957ae9b52da329b4",
+            "type": "INVOKE_FUNCTION",
+            "display": "validatePassword",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

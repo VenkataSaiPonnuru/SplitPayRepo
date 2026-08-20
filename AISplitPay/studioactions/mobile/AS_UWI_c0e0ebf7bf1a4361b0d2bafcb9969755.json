@@ -1,0 +1,24 @@
+{
+    "AS_UWI_c0e0ebf7bf1a4361b0d2bafcb9969755": {
+        "id": "AS_UWI_c0e0ebf7bf1a4361b0d2bafcb9969755",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmLogin",
+            "type": "forms",
+            "platform": "",
+            "KUID": "g66bb75bb7ad44e8bd4e91161c239d68"
+        },
+        "language": "js",
+        "actions": []
+    }
+}

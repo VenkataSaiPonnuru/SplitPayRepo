@@ -1,0 +1,116 @@
+CREATE TABLE `Users`(
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`email` VARCHAR(40) NOT NULL,
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`name` VARCHAR(40),
+	`password` VARCHAR(40),
+	`phone` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	PRIMARY KEY(`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `Users`
+	ADD CONSTRAINT `16a3dcb5f8782f17d0161699c43d8f` UNIQUE KEY(`email`);
+CREATE TABLE `Spaces`(
+	`created_by_email` VARCHAR(40),
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`description` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`name` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	`space_id` VARCHAR(40) NOT NULL,
+	PRIMARY KEY(`space_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `Spaces`
+	ADD CONSTRAINT `4755e5fc3eaa09d8b5557d1898756b` UNIQUE KEY(`space_id`);
+CREATE TABLE `SpaceMembers`(
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`email` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`member_id` VARCHAR(40) NOT NULL,
+	`SoftDeleteFlag` BOOLEAN,
+	`space_id` VARCHAR(40),
+	PRIMARY KEY(`member_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `SpaceMembers`
+	ADD CONSTRAINT `fcec4901bddc70a9b855b1578e0da0` UNIQUE KEY(`member_id`);
+CREATE TABLE `BankAccounts`(
+	`account_id` VARCHAR(40) NOT NULL,
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`institution_name` VARCHAR(40),
+	`last4` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`plaid_token` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	`user_email` VARCHAR(40),
+	PRIMARY KEY(`account_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `BankAccounts`
+	ADD CONSTRAINT `af8555ea4e6db460b3e3cc149b3da5` UNIQUE KEY(`account_id`);
+CREATE TABLE `Cards`(
+	`card_id` VARCHAR(40) NOT NULL,
+	`card_number_token` BIGINT,
+	`card_type` VARCHAR(40),
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`expiry` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`SoftDeleteFlag` BOOLEAN,
+	`space_id` VARCHAR(40),
+	PRIMARY KEY(`card_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `Cards`
+	ADD CONSTRAINT `9e2f25bce234d75875e1d59a99e1a2` UNIQUE KEY(`card_id`);
+CREATE TABLE `SplitRules`(
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`description` VARCHAR(40),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`rule_id` VARCHAR(40) NOT NULL,
+	`rule_name` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	`space_id` VARCHAR(40),
+	PRIMARY KEY(`rule_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `SplitRules`
+	ADD CONSTRAINT `0be5993c66c445e0c99bfffed967e0` UNIQUE KEY(`rule_id`);
+CREATE TABLE `transactions`(
+	`amount` VARCHAR(40),
+	`card_id` VARCHAR(40),
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`date` DATETIME(3),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`merchant` VARCHAR(40),
+	`SoftDeleteFlag` BOOLEAN,
+	`space_id` VARCHAR(40),
+	`transaction_id` VARCHAR(40) NOT NULL,
+	PRIMARY KEY(`transaction_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `transactions`
+	ADD CONSTRAINT `4f3c56d1adb3a855db22b1f5a2a7d4` UNIQUE KEY(`transaction_id`);
+CREATE TABLE `TransactionSplits`(
+	`amount` VARCHAR(40),
+	`CreatedBy` VARCHAR(32),
+	`CreatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+	`LastUpdatedBy` VARCHAR(32),
+	`LastUpdatedDateTime` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+	`SoftDeleteFlag` BOOLEAN,
+	`split_id` VARCHAR(40) NOT NULL,
+	`status` VARCHAR(40),
+	`transaction_id` VARCHAR(40),
+	`user_id` VARCHAR(40),
+	PRIMARY KEY(`split_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE `TransactionSplits`
+	ADD CONSTRAINT `0831a97660d284e2bc272271aaff08` UNIQUE KEY(`split_id`);

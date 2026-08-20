@@ -1,0 +1,155 @@
+{
+  "androidwearos": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "border_style": "rc",
+    "font_color": "222222ff",
+    "font_name": "SF-UI-Text-Regular",
+    "font_size": 120,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "000000",
+      "nm": 0,
+      "x": -2,
+      "y": 0
+    }
+  },
+  "background_color": "20232bff",
+  "bg_type": "one",
+  "border_color": "353535ff",
+  "border_style": "rc",
+  "border_type": 0,
+  "border_width": 1,
+  "delinkedPltfrms": {
+    "androidwear": [],
+    "desktop": [],
+    "mobile": [
+      "android"
+    ],
+    "tablet": [],
+    "watch": []
+  },
+  "desktopweb": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "font_color": "222222ff",
+    "font_name": "Helvetica",
+    "font_size": 120,
+    "isForked": true
+  },
+  "fontSizeInPx": false,
+  "font_color": "ffffff66",
+  "font_name": "",
+  "font_size": 90,
+  "font_style": "normal",
+  "font_weight": "normal",
+  "ipad": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "border_style": "rc",
+    "font_color": "222222ff",
+    "font_name": "System",
+    "font_size": 120,
+    "isForked": true
+  },
+  "isDefaultSkin": false,
+  "kiosk": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "border_style": "rc",
+    "font_color": "222222ff",
+    "font_name": "GenericMonospace",
+    "font_size": 120,
+    "isForked": true
+  },
+  "kuid": "s4299485fed74360b09392bc949d3baf",
+  "nativemac": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "bottom_left_border_color": "28282816",
+    "bottom_left_border_style": "plain",
+    "bottom_left_border_width": 1,
+    "bottom_right_border_color": "28282816",
+    "bottom_right_border_style": "plain",
+    "bottom_right_border_width": 1,
+    "isForked": true,
+    "top_left_border_color": "28282816",
+    "top_left_border_style": "plain",
+    "top_left_border_width": 1,
+    "top_right_border_color": "28282816",
+    "top_right_border_style": "plain",
+    "top_right_border_width": 1
+  },
+  "nativewin": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "bottom_left_border_color": "28282816",
+    "bottom_left_border_style": "plain",
+    "bottom_left_border_width": 1,
+    "bottom_right_border_color": "28282816",
+    "bottom_right_border_style": "plain",
+    "bottom_right_border_width": 1,
+    "isForked": true,
+    "top_left_border_color": "28282816",
+    "top_left_border_style": "plain",
+    "top_left_border_width": 1,
+    "top_right_border_color": "28282816",
+    "top_right_border_style": "plain",
+    "top_right_border_width": 1
+  },
+  "spaandroidtablet": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "font_color": "222222ff",
+    "font_name": "Helvetica",
+    "font_size": 120,
+    "isForked": true
+  },
+  "spaipad": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "font_color": "222222ff",
+    "font_name": "Helvetica",
+    "font_size": 120,
+    "isForked": true
+  },
+  "spawindowstablet": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "font_color": "222222ff",
+    "font_name": "Helvetica",
+    "font_size": 120,
+    "isForked": true
+  },
+  "tabrcandroid": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "border_style": "rc",
+    "font_color": "222222ff",
+    "font_name": "default",
+    "font_size": 120,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "000000",
+      "nm": 0,
+      "x": -2,
+      "y": 0
+    }
+  },
+  "wType": "TextField",
+  "watchos": {
+    "font_size": 90,
+    "isForked": false
+  },
+  "windows8": {
+    "background_color": "ffffff00",
+    "bg_type": "one",
+    "border_style": "rc",
+    "font_color": "222222ff",
+    "font_name": "GenericMonospace",
+    "font_size": 120,
+    "isForked": true
+  }
+}

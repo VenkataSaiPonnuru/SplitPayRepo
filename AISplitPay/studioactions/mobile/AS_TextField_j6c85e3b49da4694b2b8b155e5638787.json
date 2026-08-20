@@ -1,0 +1,23 @@
+{
+    "AS_TextField_j6c85e3b49da4694b2b8b155e5638787": {
+        "id": "AS_TextField_j6c85e3b49da4694b2b8b155e5638787",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "changedtext"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onDone_i5fe1ec772ba475b83ab018a71731d2f",
+            "type": "INVOKE_FUNCTION",
+            "display": "validatePassword",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

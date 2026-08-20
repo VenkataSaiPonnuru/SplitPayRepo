@@ -1,0 +1,58 @@
+{
+    "SplitPayStorageObjSvc_Members": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "Members",
+        "objectid": "444708"
+    },
+    "SplitPayStorageObjSvc_Cards": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "Cards",
+        "objectid": "444710"
+    },
+    "SplitPayStorageObjSvc_SplitRules": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "SplitRules",
+        "objectid": "444712"
+    },
+    "SplitPayStorageObjSvc_SpaceMembers": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "SpaceMembers",
+        "objectid": "444714"
+    },
+    "SplitPayStorageObjSvc_BankAccounts": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "BankAccounts",
+        "objectid": "444716"
+    },
+    "SplitPayStorageObjSvc_Transactions": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "Transactions",
+        "objectid": "444718"
+    },
+    "SplitPayStorageObjSvc_TransactionSplits": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "TransactionSplits",
+        "objectid": "444720"
+    },
+    "SplitPayStorageObjSvc_Spaces": {
+        "servicename": "SplitPayStorageObjSvc",
+        "serviceid": "da65dc53-d312-497e-8644-05d85fd8c23c",
+        "type": "objectsvcs",
+        "objectname": "Spaces",
+        "objectid": "444722"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "AS_Button_acb2630caa7347f3b715c056b35f4b99": {
+        "id": "AS_Button_acb2630caa7347f3b715c056b35f4b99",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onClick_ea811f8244484b95b8b0d392f6c63a07",
+            "type": "INVOKE_FUNCTION",
+            "display": "validateUsernameAndPassword",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

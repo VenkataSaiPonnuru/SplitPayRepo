@@ -1,0 +1,29 @@
+{
+    "AS_Button_c69bf077d8c94e4da8dcd661ab007d4e": {
+        "id": "AS_Button_c69bf077d8c94e4da8dcd661ab007d4e",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmAddToWallet",
+            "type": "forms",
+            "platform": "",
+            "KUID": "i2081dbe5ad74b599d1c34b5239a4d90"
+        },
+        "language": "js",
+        "eventType": "onClick",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__dc638ed7927c47af84e4ec9b5cac69b4",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "navigateToCardSuccess",
+            "display": "navigateToCardSuccess",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

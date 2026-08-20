@@ -1,0 +1,5 @@
+{
+  "dependentJars" : [ "sampleCommandHandle.jar" ],
+  "mapType" : "java.util.HashMap",
+  "empty" : true
+}

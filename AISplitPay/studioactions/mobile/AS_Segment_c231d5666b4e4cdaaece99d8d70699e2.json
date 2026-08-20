@@ -1,0 +1,36 @@
+{
+    "AS_Segment_c231d5666b4e4cdaaece99d8d70699e2": {
+        "id": "AS_Segment_c231d5666b4e4cdaaece99d8d70699e2",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "number",
+            "name": "sectionNumber"
+        }, {
+            "datatype": "number",
+            "name": "rowNumber"
+        }],
+        "contextObj": {
+            "name": "frmSpaceDetails",
+            "type": "forms",
+            "platform": "",
+            "KUID": "d87cd9c5b2484ee393600ffa71a152c7"
+        },
+        "language": "js",
+        "eventType": "onRowClick",
+        "actions": [{
+            "id": "NAVIGATE_TO_FORM__b993d2c7cd3148b5821da8a262b91994",
+            "type": "NAVIGATE_TO_FORM",
+            "formId": "frmTransactionDetails",
+            "formKUID": "c32b76a413cc440c981aafe3637bddda",
+            "projectName": "AISplitPay",
+            "mappings": {},
+            "mappingsOrder": [],
+            "enableMappingEditor": true,
+            "package": "",
+            "isCustomInput": false
+        }]
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "AS_TextField_j4bd97030b9e4a468a4786c086a15bb4": {
+        "id": "AS_TextField_j4bd97030b9e4a468a4786c086a15bb4",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "changedtext"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onDone_h20b6829d6664d41ad8d86e853f2b883",
+            "type": "INVOKE_FUNCTION",
+            "display": "validateUsername",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

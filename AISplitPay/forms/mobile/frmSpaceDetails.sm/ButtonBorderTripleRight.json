@@ -1,0 +1,51 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "10dp"
+    },
+    "_skin_": "s1e8cafdc2e5476f94f51b5dd2d4c466",
+    "_text_": "Card Management",
+    "_top_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "sfc58cf923224a3b86b3bd600de6a171"
+    },
+    "displaytext": true,
+    "id": "ButtonBorderTripleRight",
+    "ide_onClick": "AS_Button_cd19f2a022574f4dbc2f9313307e5dea",
+    "info": null,
+    "isvisible": true,
+    "kuid": "f6741f37b2be4fdf893a493a503877c2",
+    "name": "kony.ui.Button",
+    "parent": "ContainerButtonBorderTripleRight",
+    "pf": "frmSpaceDetails",
+    "wType": "Button",
+    "zindex": 1
+}

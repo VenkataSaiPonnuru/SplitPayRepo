@@ -1,0 +1,24 @@
+{
+    "AS_Button_fef5e71d0169456ba2ea83df89a0a847": {
+        "id": "AS_Button_fef5e71d0169456ba2ea83df89a0a847",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "eventType": "onClick",
+        "actions": [{
+            "id": "NAVIGATE_TO_FORM__ide_onClick_efce516d98a941b3a62c436f5e58ed19",
+            "type": "NAVIGATE_TO_FORM",
+            "formId": "frmCreateSpaceStep2",
+            "formKUID": "a624739189b14740b288c66e528b20d8",
+            "projectName": "AISplitPay",
+            "mappings": {},
+            "mappingsOrder": [],
+            "enableMappingEditor": true,
+            "package": "",
+            "isCustomInput": false
+        }]
+    }
+}
